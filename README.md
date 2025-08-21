@@ -4,6 +4,7 @@
 # =========================================
 # Git aliaslar
 # =========================================
+```bash
 alias gs='git status'                       # git status
 alias ga='git add'                          # git add
 alias gc='git commit -m'                    # git commit -m
@@ -17,6 +18,7 @@ alias gcl='git clone'                       # git clone
 alias gr='git reset'                        # git reset
 alias gss='git stash save'                  # git stash save
 alias gsp='git stash pop'                   # git stash pop
+```
 
 # =========================================
 # Linux command aliaslar
